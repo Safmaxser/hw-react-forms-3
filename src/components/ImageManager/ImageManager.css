@@ -1,0 +1,119 @@
+.image-manager {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+}
+
+.control-image {
+    position: relative;
+    display: flex;
+    flex-direction: column;    
+    gap: 15px;
+    box-sizing: border-box;
+    padding: 50px 20px 40px;
+    width: 100%;
+    max-width: 600px;
+    height: 200px;
+    background-color: #c1ebdd;    
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+.select-file {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    margin: 0;    
+    width: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.overlap {    
+    position: absolute;
+    box-sizing: border-box;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    margin: 0; 
+    padding: 70px 120px;   
+    width: 100%;
+    background-color: #c1ebdd;
+    font-size: 30px;
+    text-align: center;
+    border-radius: 20px;
+    cursor: pointer;
+    pointer-events: none;
+}
+
+.notice {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: self-end;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    margin: 0; 
+    padding: 20px;
+    font-size: 18px;
+    color: #e91313;
+    text-align: center;
+    white-space: pre-line;
+    pointer-events: none;
+}
+
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap;    
+    box-sizing: border-box;
+    gap: 70px;
+    padding: 60px;
+    width: 100%;
+}
+
+.image-block {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    box-sizing: border-box;
+    padding: 5px;
+    width: 200px;
+    height: 200px;
+    background-color: #1b5541;
+    border: 1px solid black;
+}
+
+.image-btn-delete {
+    position: absolute;
+    top: -25px;
+    right: -25px;
+    width: 50px;
+    height: 50px;    
+    background-color: #cef4e6;
+    border: 1px solid black;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.image-btn-delete:hover {
+    background-color: #a5d2c1;
+}
+
+.image-title {
+    font-size: 15px;
+    color: #ffffff;
+}
+
+.image-picture {
+    max-height: 70%;
+    max-width: 100%
+}
